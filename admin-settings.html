@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Settings — Lao Web Studio Admin</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#132b50" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Lao Web Studio" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css">
@@ -37,4 +45,4 @@
 </main>
 <script>document.querySelector('[data-page-link="settings"]')?.classList.add('active');</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-client.js"></script><script src="admin-settings.js"></script>
-<script src="admin-i18n-v3.js"></script></body></html>
+<script src="admin-i18n-v3.js"></script><script src="pwa.js"></script></body></html>

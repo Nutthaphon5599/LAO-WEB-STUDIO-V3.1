@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Customers — Lao Web Studio Admin</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#132b50" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Lao Web Studio" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css">
@@ -25,7 +33,7 @@
 <main class="admin-main"><p id="global-status" class="save-status" aria-live="polite"></p>
 <section id="login-card" class="pricing-admin-card" hidden><h2 data-ai="adminLogin"></h2><form id="login-form" class="pricing-admin-form"><label>Email<input id="login-email" type="email" required></label><label><span data-ai="password"></span><input id="login-password" type="password" required></label><button class="btn btn-primary" type="submit" data-ai="login"></button></form></section>
 <div id="admin-app" hidden>
-<section class="admin-intro admin-page-section page-dashboard"><span>WEBSITE ADMIN · V3.0 UNIFIED ADMIN LANGUAGE</span><h1 data-ai="introTitle"></h1><p data-ai="introText"></p><div class="notice"><b data-ai="note"></b> <span data-ai="noteText"></span></div></section>
+<section class="admin-intro admin-page-section page-dashboard"><span>WEBSITE ADMIN · V3.2 PWA APPLICATION</span><h1 data-ai="introTitle"></h1><p data-ai="introText"></p><div class="notice"><b data-ai="note"></b> <span data-ai="noteText"></span></div></section>
 <section class="pricing-admin-card v24-overview-card admin-page-section page-dashboard"><div class="admin-list-head"><div><span class="mini-label">BUSINESS CRM · V2.5</span><h2>Dashboard</h2></div><span class="owner-badge">Owner: Nutthaphon</span></div><div id="v24-dashboard" class="v24-dashboard"></div></section>
 <section class="pricing-admin-card leads-card admin-page-section page-customers">
   <div class="admin-list-head"><div><span class="mini-label">CUSTOMER CRM</span><h2 data-ai="crmTitle"></h2></div><div class="crm-head-actions"><button id="export-leads" class="btn btn-secondary small" type="button">Export CSV</button><button id="refresh-leads" class="btn btn-secondary small" type="button" data-ai="refresh"></button></div></div>
@@ -50,4 +58,4 @@
 <div><div class="admin-list-head"><h2><span data-ai="currentProjects"></span> <span id="count"></span></h2></div><div id="project-list" class="admin-list"></div></div></section>
 <div class="admin-logout-wrap"><button id="logout" class="text-btn danger" type="button" data-ai="logout"></button></div></div></main>
 <script>document.querySelector(`[data-page-link="${document.body.dataset.adminPage}"]`)?.classList.add("active");</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-client.js"></script><script src="projects.js"></script><script src="pricing.js"></script><script src="leads.js"></script><script src="admin.js"></script><script src="crm-v24.js"></script><script src="crm-v25.js"></script>
-<script src="admin-workflow.js"></script><script src="admin-calendar.js"></script><script src="admin-permissions.js"></script><script src="admin-i18n-v3.js"></script></body></html>
+<script src="admin-workflow.js"></script><script src="admin-calendar.js"></script><script src="admin-permissions.js"></script><script src="admin-i18n-v3.js"></script><script src="pwa.js"></script></body></html>

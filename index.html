@@ -4,7 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Lao Web Studio - professional website design and development in Laos." />
-  <title>V3.1 · Lao Web Studio</title>
+  <title>V3.2 · Lao Web Studio</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#132b50" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Lao Web Studio" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,6 +23,7 @@
   <a class="brand" href="#home"><img src="assets/logo.png" alt="Lao Web Studio logo"><span>LAO WEB STUDIO</span></a>
   <nav id="nav"></nav>
   <div class="header-actions">
+    <button id="pwa-install-button" class="btn btn-secondary small" type="button" hidden>Install App</button>
     <select id="lang" aria-label="Language"><option value="lo">ລາວ</option><option value="th">ไทย</option><option value="en">EN</option></select>
     <a class="btn btn-primary small" href="#contact" data-i="quote"></a>
   </div>
@@ -98,5 +107,5 @@
 <script src="script.js"></script>
 <script src="frontend-motion.js"></script>
 <script>renderPricing().catch(console.error);</script>
-</body>
+<script src="pwa.js"></script></body>
 </html>
