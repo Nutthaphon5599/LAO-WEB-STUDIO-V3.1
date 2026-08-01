@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Settings — Lao Web Studio Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body" data-admin-page="settings">
+<header class="admin-header">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span>LAO WEB STUDIO</span></a>
+  <div class="header-actions"><select id="admin-lang" aria-label="Language"><option value="lo">ລາວ</option><option value="th">ไทย</option><option value="en">EN</option></select><a class="btn btn-secondary" href="index.html">View website</a></div>
+</header>
+<nav class="admin-nav" aria-label="Admin navigation">
+  <a href="admin.html" data-page-link="dashboard">Dashboard</a><a href="admin-customers.html" data-page-link="customers">Customers</a><a href="admin-quotations.html" data-page-link="quotations">Quotations</a><a href="admin-appointments.html" data-page-link="appointments">Appointments</a><a href="admin-team.html" data-page-link="team">Team</a><a href="admin-pricing.html" data-page-link="pricing">Pricing</a><a href="admin-projects.html" data-page-link="projects">Portfolio</a><a href="admin-settings.html" data-page-link="settings">Settings</a>
+</nav>
+<main class="admin-main v28-settings-main">
+  <p id="settings-status" class="save-status" aria-live="polite"></p>
+  <section id="settings-login" class="pricing-admin-card" hidden><h2>Admin login required</h2><p>กรุณาเข้าสู่ระบบจากหน้า Admin ก่อนเปิด Settings</p><a class="btn btn-primary" href="admin.html">Go to Admin Login</a></section>
+  <div id="settings-app" hidden>
+    <section class="admin-intro"><span>ADMIN SETTINGS · V2.8</span><h1>ตั้งค่าระบบ</h1><p>จัดการข้อมูลบริษัท ค่าเริ่มต้น Workflow และการแจ้งเตือนจากหน้าเดียว</p></section>
+    <form id="settings-form" class="v28-settings-grid">
+      <section class="pricing-admin-card"><span class="mini-label">COMPANY</span><h2>ข้อมูลบริษัท</h2>
+        <div class="v28-form-grid"><label>ชื่อบริษัท<input id="company-name" required></label><label>อีเมล<input id="company-email" type="email"></label><label>เบอร์โทร<input id="company-phone"></label><label>WhatsApp<input id="company-whatsapp"></label><label class="wide">ที่อยู่<textarea id="company-address" rows="3"></textarea></label></div>
+      </section>
+      <section class="pricing-admin-card"><span class="mini-label">WORKFLOW DEFAULTS</span><h2>ค่าเริ่มต้นงาน</h2>
+        <div class="v28-form-grid"><label>ภาษาเริ่มต้น<select id="default-language"><option value="lo">ລາວ</option><option value="th">ไทย</option><option value="en">English</option></select></label><label>สถานะลูกค้าใหม่<select id="default-status"><option value="new">ลูกค้าใหม่</option><option value="contacted">ติดต่อแล้ว</option></select></label><label>ความสำคัญเริ่มต้น<select id="default-priority"><option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option></select></label><label>ติดตามภายใน (วัน)<input id="follow-up-days" type="number" min="0" max="365"></label></div>
+      </section>
+      <section class="pricing-admin-card"><span class="mini-label">NOTIFICATIONS</span><h2>การแจ้งเตือน</h2>
+        <div class="v28-switch-list"><label><input id="notify-overdue" type="checkbox"> แจ้งงานเกินกำหนดใน Dashboard</label><label><input id="notify-followup" type="checkbox"> แจ้งลูกค้าที่ต้องติดตามวันนี้</label><label><input id="confirm-delete" type="checkbox"> ถามยืนยันก่อนลบข้อมูล</label><label><input id="compact-mode" type="checkbox"> ใช้โหมดรายการแบบกระชับ</label></div>
+      </section>
+      <section class="pricing-admin-card"><span class="mini-label">CONNECTION</span><h2>สถานะ Supabase</h2><div class="v28-connection"><span id="supabase-dot"></span><div><b id="supabase-state">กำลังตรวจสอบ...</b><p id="supabase-url"></p></div></div><p class="notice">เพื่อความปลอดภัย หน้านี้ไม่แสดงหรือแก้ไข Anon Key</p></section>
+      <section class="pricing-admin-card v28-actions"><button class="btn btn-primary" type="submit">บันทึก Settings</button><button id="reset-settings" class="btn btn-secondary" type="button">คืนค่าเริ่มต้น</button><button id="logout" class="text-btn danger" type="button">Logout</button></section>
+    </form>
+  </div>
+</main>
+<script>document.querySelector('[data-page-link="settings"]')?.classList.add('active');</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="supabase-client.js"></script><script src="admin-settings.js"></script>
+<script src="admin-i18n-v3.js"></script></body></html>

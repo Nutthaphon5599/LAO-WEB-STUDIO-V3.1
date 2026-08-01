@@ -1,0 +1,37 @@
+(()=>{
+  const packs={
+    lo:{
+      nav:{dashboard:'ໜ້າຫຼັກ',customers:'ລູກຄ້າ',quotations:'ໃບສະເໜີລາຄາ',appointments:'ນັດໝາຍ',team:'ທີມງານ',pricing:'ລາຄາ',projects:'ຜົນງານ',settings:'ຕັ້ງຄ່າ'},
+      exact:{'View website':'ເບິ່ງໜ້າເວັບ','Dashboard':'ໜ້າຫຼັກ','Customers':'ລູກຄ້າ','Quotations':'ໃບສະເໜີລາຄາ','Appointments':'ນັດໝາຍ','Team':'ທີມງານ','Pricing':'ລາຄາ','Portfolio':'ຜົນງານ','Settings':'ຕັ້ງຄ່າ','Owner: Nutthaphon':'ເຈົ້າຂອງ: Nutthaphon','Current owner: Nutthaphon':'ເຈົ້າຂອງປັດຈຸບັນ: Nutthaphon','Export CSV':'ສົ່ງອອກ CSV','New':'ໃໝ່','Contacted':'ຕິດຕໍ່ແລ້ວ','Completed':'ສຳເລັດ','Today':'ມື້ນີ້','Upcoming appointments':'ນັດໝາຍທີ່ຈະມາເຖິງ','New appointment':'ສ້າງນັດໝາຍ','Appointment title':'ຫົວຂໍ້ນັດໝາຍ','Customer':'ລູກຄ້າ','Date':'ວັນທີ','Time':'ເວລາ','Channel':'ຊ່ອງທາງ','Owner':'ຜູ້ຮັບຜິດຊອບ','Status':'ສະຖານະ','Note':'ໝາຍເຫດ','Delete':'ລຶບ','Save appointment':'ບັນທຶກນັດໝາຍ','Phone':'ໂທລະສັບ','Meeting':'ປະຊຸມ','Video call':'ວິດີໂອຄອນ','Scheduled':'ກຳນົດແລ້ວ','Cancelled':'ຍົກເລີກ','Employee name':'ຊື່ພະນັກງານ','Add employee':'ເພີ່ມພະນັກງານ','Save permissions':'ບັນທຶກສິດ','กำหนดสิทธิ์แต่ละตำแหน่ง':'ກຳນົດສິດຂອງແຕ່ລະຕຳແໜ່ງ','เฉพาะ Owner เท่านั้นที่เห็นและแก้ไขส่วนนี้ได้ กำหนดสิทธิ์ View, Add, Edit และ Delete สำหรับ Manager และ Staff':'ສະເພາະ Owner ເທົ່ານັ້ນທີ່ເບິ່ງ ແລະ ແກ້ໄຂສ່ວນນີ້ໄດ້. ສາມາດກຳນົດສິດ ເບິ່ງ, ເພີ່ມ, ແກ້ໄຂ ແລະ ລຶບ ໃຫ້ Manager ແລະ Staff.','Admin login required':'ຕ້ອງເຂົ້າລະບົບ Admin','กรุณาเข้าสู่ระบบจากหน้า Admin ก่อนเปิด Settings':'ກະລຸນາເຂົ້າລະບົບຈາກໜ້າ Admin ກ່ອນເປີດຕັ້ງຄ່າ','Go to Admin Login':'ໄປໜ້າເຂົ້າລະບົບ','ตั้งค่าระบบ':'ຕັ້ງຄ່າລະບົບ','ข้อมูลบริษัท':'ຂໍ້ມູນບໍລິສັດ','ค่าเริ่มต้นงาน':'ຄ່າເລີ່ມຕົ້ນວຽກ','การแจ้งเตือน':'ການແຈ້ງເຕືອນ','สถานะ Supabase':'ສະຖານະ Supabase','บันทึก Settings':'ບັນທຶກການຕັ້ງຄ່າ','คืนค่าเริ่มต้น':'ຄືນຄ່າເລີ່ມຕົ້ນ','Logout':'ອອກຈາກລະບົບ'},
+      addAppointment:'+ ເພີ່ມນັດໝາຍ'
+    },
+    th:{
+      nav:{dashboard:'แดชบอร์ด',customers:'ลูกค้า',quotations:'ใบเสนอราคา',appointments:'นัดหมาย',team:'ทีมงาน',pricing:'ราคา',projects:'ผลงาน',settings:'ตั้งค่า'},
+      exact:{'View website':'ดูหน้าเว็บไซต์','Dashboard':'แดชบอร์ด','Customers':'ลูกค้า','Quotations':'ใบเสนอราคา','Appointments':'นัดหมาย','Team':'ทีมงาน','Pricing':'ราคา','Portfolio':'ผลงาน','Settings':'ตั้งค่า','Owner: Nutthaphon':'เจ้าของ: Nutthaphon','Current owner: Nutthaphon':'เจ้าของปัจจุบัน: Nutthaphon','Export CSV':'ส่งออก CSV','New':'ใหม่','Contacted':'ติดต่อแล้ว','Completed':'เสร็จแล้ว','Today':'วันนี้','Upcoming appointments':'นัดหมายที่กำลังจะมาถึง','New appointment':'สร้างนัดหมาย','Appointment title':'หัวข้อนัดหมาย','Customer':'ลูกค้า','Date':'วันที่','Time':'เวลา','Channel':'ช่องทาง','Owner':'ผู้รับผิดชอบ','Status':'สถานะ','Note':'หมายเหตุ','Delete':'ลบ','Save appointment':'บันทึกนัดหมาย','Phone':'โทรศัพท์','Meeting':'ประชุม','Video call':'วิดีโอคอล','Scheduled':'กำหนดแล้ว','Cancelled':'ยกเลิก','Employee name':'ชื่อพนักงาน','Add employee':'เพิ่มพนักงาน','Save permissions':'บันทึกสิทธิ์','กำหนดสิทธิ์แต่ละตำแหน่ง':'กำหนดสิทธิ์แต่ละตำแหน่ง','เฉพาะ Owner เท่านั้นที่เห็นและแก้ไขส่วนนี้ได้ กำหนดสิทธิ์ View, Add, Edit และ Delete สำหรับ Manager และ Staff':'เฉพาะ Owner เท่านั้นที่ดูและแก้ไขส่วนนี้ได้ กำหนดสิทธิ์ ดู เพิ่ม แก้ไข และลบ สำหรับ Manager และ Staff','Admin login required':'ต้องเข้าสู่ระบบ Admin','กรุณาเข้าสู่ระบบจากหน้า Admin ก่อนเปิด Settings':'กรุณาเข้าสู่ระบบจากหน้า Admin ก่อนเปิดหน้าตั้งค่า','Go to Admin Login':'ไปหน้าเข้าสู่ระบบ','ตั้งค่าระบบ':'ตั้งค่าระบบ','ข้อมูลบริษัท':'ข้อมูลบริษัท','ค่าเริ่มต้นงาน':'ค่าเริ่มต้นงาน','การแจ้งเตือน':'การแจ้งเตือน','สถานะ Supabase':'สถานะ Supabase','บันทึก Settings':'บันทึกการตั้งค่า','คืนค่าเริ่มต้น':'คืนค่าเริ่มต้น','Logout':'ออกจากระบบ'},
+      addAppointment:'+ เพิ่มนัดหมาย'
+    },
+    en:{
+      nav:{dashboard:'Dashboard',customers:'Customers',quotations:'Quotations',appointments:'Appointments',team:'Team',pricing:'Pricing',projects:'Portfolio',settings:'Settings'},
+      exact:{'View website':'View website','Dashboard':'Dashboard','Customers':'Customers','Quotations':'Quotations','Appointments':'Appointments','Team':'Team','Pricing':'Pricing','Portfolio':'Portfolio','Settings':'Settings','Owner: Nutthaphon':'Owner: Nutthaphon','Current owner: Nutthaphon':'Current owner: Nutthaphon','Export CSV':'Export CSV','New':'New','Contacted':'Contacted','Completed':'Completed','Today':'Today','Upcoming appointments':'Upcoming appointments','New appointment':'New appointment','Appointment title':'Appointment title','Customer':'Customer','Date':'Date','Time':'Time','Channel':'Channel','Owner':'Owner','Status':'Status','Note':'Note','Delete':'Delete','Save appointment':'Save appointment','Phone':'Phone','Meeting':'Meeting','Video call':'Video call','Scheduled':'Scheduled','Cancelled':'Cancelled','Employee name':'Employee name','Add employee':'Add employee','Save permissions':'Save permissions','กำหนดสิทธิ์แต่ละตำแหน่ง':'Role permissions','เฉพาะ Owner เท่านั้นที่เห็นและแก้ไขส่วนนี้ได้ กำหนดสิทธิ์ View, Add, Edit และ Delete สำหรับ Manager และ Staff':'Only the Owner can view and edit this section. Set View, Add, Edit and Delete permissions for Managers and Staff.','Admin login required':'Admin login required','กรุณาเข้าสู่ระบบจากหน้า Admin ก่อนเปิด Settings':'Please log in from the Admin page before opening Settings.','Go to Admin Login':'Go to Admin Login','ตั้งค่าระบบ':'System settings','ข้อมูลบริษัท':'Company information','ค่าเริ่มต้นงาน':'Workflow defaults','การแจ้งเตือน':'Notifications','สถานะ Supabase':'Supabase status','บันทึก Settings':'Save settings','คืนค่าเริ่มต้น':'Restore defaults','Logout':'Log out'},
+      addAppointment:'+ Add appointment'
+    }
+  };
+  const lang=()=>localStorage.getItem('lws-lang')||localStorage.getItem('lws_admin_language')||'lo';
+  const clean=s=>String(s||'').replace(/\s+/g,' ').trim();
+  function translateTextNodes(root=document.body){
+    const p=packs[lang()]||packs.lo;
+    document.documentElement.lang=lang();
+    document.querySelectorAll('[data-page-link]').forEach(a=>{const k=a.dataset.pageLink;a.textContent=p.nav[k]||a.textContent});
+    const add=document.getElementById('v25-add-appointment'); if(add)add.textContent=p.addAppointment;
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(n){return n.parentElement&& !['SCRIPT','STYLE','TEXTAREA','OPTION'].includes(n.parentElement.tagName)&&clean(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    const nodes=[]; while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(n=>{const key=clean(n.nodeValue); if(p.exact[key])n.nodeValue=n.nodeValue.replace(key,p.exact[key]);});
+    document.querySelectorAll('input[placeholder],textarea[placeholder]').forEach(el=>{const k=clean(el.placeholder);if(p.exact[k])el.placeholder=p.exact[k]});
+    const sel=document.getElementById('admin-lang'); if(sel)sel.value=lang();
+  }
+  function setLanguage(v){localStorage.setItem('lws-lang',v);localStorage.setItem('lws_admin_language',v);translateTextNodes();}
+  document.addEventListener('change',e=>{if(e.target?.id==='admin-lang'||e.target?.id==='default-language')setLanguage(e.target.value)});
+  let queued=false; const observer=new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;translateTextNodes()})});
+  document.addEventListener('DOMContentLoaded',()=>{translateTextNodes();observer.observe(document.body,{childList:true,subtree:true});});
+  window.LWSAdminI18nV3={setLanguage,apply:translateTextNodes};
+})();
